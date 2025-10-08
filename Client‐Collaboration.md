@@ -46,9 +46,7 @@ graph TD
 #### **Stakeholder Contact Information**
 | Contact | Role | Email | Phone | Preferred Communication |
 |---------|------|-------|-------|------------------------|
-| Dr. Sarah Chen | Faculty Lead | s.chen@university.edu | (555) 123-4567 | Email, Weekly Meetings |
-| Mark Rodriguez | IT Admin | m.rodriguez@university.edu | (555) 234-5678 | Email, Slack |
-| Lisa Park | Accessibility | l.park@university.edu | (555) 345-6789 | Email, Formal Reviews |
+| Tammy Moore | Instructional Designer | teacher.tammy.moore@gmail.com | (870) 703-6385 | Email |
 
 ---
 
